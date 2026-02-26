@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            box-sizing: border-box;
+        }
+        body{
+           background: azure;
+           line-height: 1.7;
+        }
+        .container{
+             max-width: 900px;
+             margin: auto;
+            background: #fff;
+
+        }
+        .product-image{
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .product-tital{
+            position: sticky;
+            top: 0;
+            background: #ffffff;
+            padding: 15px 20px;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="containe">
+        <div class="product-image">
+            <img src="data:image/webp;base64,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" alt="">
+        </div>
+        <div class="product-tital">
+            <p>Product info</p>
+            <p>$70000</p>
+
+        </div>
+        <div><p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minima enim magni minus earum consectetur iure fugit obcaecati blanditiis molestiae quidem esse, porro facilis sint impedit! Nemo quos quia sequi eius.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum dolorem maxime distinctio facilis soluta reiciendis reprehenderit repellendus nihil doloremque ipsa excepturi quos eum ut totam id, quia magnam voluptate modi!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi totam at aperiam ab assumenda adipisci labore saepe aliquam quas minus, voluptatibus, nemo culpa ipsum eos enim voluptatum harum consectetur necessitatibus.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, necessitatibus? Minus, illum suscipit dolorem asperiores esse, molestiae consequuntur alias aspernatur delectus, corporis iure odit veritatis vitae sed consectetur at a.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est odio libero dolorem, explicabo, corrupti quaerat nostrum, necessitatibus fuga ducimus culpa incidunt mollitia porro. Repudiandae, beatae vitae ad expedita placeat quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis delectus veritatis impedit totam nesciunt harum iste officiis, consectetur sequi sed neque! Dolorum in similique molestias iste harum labore modi fugit!</p></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, necessitatibus? Minus, illum suscipit dolorem asperiores esse, molestiae consequuntur alias aspernatur delectus, corporis iure odit veritatis vitae sed consectetur at a.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est odio libero dolorem, explicabo, corrupti quaerat nostrum, necessitatibus fuga ducimus culpa incidunt mollitia porro. Repudiandae, beatae vitae ad expedita placeat quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis delectus veritatis impedit totam nesciunt harum iste officiis, consectetur sequi sed neque! Dolorum in similique molestias iste harum labore modi fugit!</p></div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis delectus veritatis impedit totam nesciunt harum iste officiis, consectetur sequi sed neque! Dolorum in similique molestias iste harum labore modi fugit!</p></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, necessitatibus? Minus, illum suscipit dolorem asperiores esse, molestiae consequuntur alias aspernatur delectus, corporis iure odit veritatis vitae sed consectetur at a.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est odio libero dolorem, explicabo, corrupti quaerat nostrum, necessitatibus fuga ducimus culpa incidunt mollitia porro. Repudiandae, beatae vitae ad expedita placeat quisquam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis delectus veritatis impedit totam nesciunt harum iste officiis, consectetur sequi sed neque! Dolorum in similique molestias iste harum labore modi fugit!</p></div>
+
+    
+    
+    </div>
+    
+</body>
+</html>

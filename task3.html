@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100px;
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 270px;
+
+                }
+                .avatara{
+                    position: relative;
+                    width: 190px;
+                    aspect-ratio: 1/1;
+                }
+                .avatara img{
+                    height: 100%;
+                    width: 100%;
+                    border-radius: 15px;
+                    background-color: cadetblue;
+                    object-fit: cover;
+                    display: block;
+                }
+                    .avatara img:hover{
+                               transform: scale(1.6);
+                               background-color: #22c55e;
+
+                    }
+                 
+
+
+                
+                .badge {
+              position: absolute;
+                bottom: 5%;
+                 right: 5%;
+               width: 22%;
+                aspect-ratio: 1 / 1;
+                background: #22c55e; 
+                border-radius: 50%;
+                 border: 3px solid white; 
+}
+    </style>
+</head>
+<body>
+    <div class="avatara">
+        <img src="data:image/webp;base64,UklGRlQFAABXRUJQVlA4IEgFAABwHwCdASq4ALgAPp1MoUulpCMhpzKI8LATiWVu4W8g65na9heXR7uFHEf9WrL/PRjA7DQ0RUxNS8bOoN0ePSA/U8izMzMzMzMzMzMzMzMzFfLfa7m+M/yiOmib9EsXsgZWx8DhEgB3TgTX137l+E/BIos8m+SbYl7gn9bAUhzH2rmWnXQqz9gUjUdfG0k5wTkFTWvBb05iHIiah66AabsUOjQ8UNFESXAQ78R/aWolyJgM1JW6FPcLBuXwuEz3snBu7D0pt6c5LPSADVoXlH5PugTXfcYknBtKwHNklsQPKKrBI3LBlqi9rSSe0za9gdwmPmZO5kF6STWZmZmZmZmZmZmAAAD+/mtwAABSR/u+YLjbZ+dmZ0i3suCVcTeV+h5xMcHSWTiYP9tBZhf2zPoSeEay/OmBxYJq6xnyVwcvUC6/ATKcu4A8EyhT2roJp02RqLgVF9gsLTTAa3c2OYwtL/eXSi/KaG1f676oGLtHLMKQzjAFxLnjw24FCIeG3X6E84LrJcrfBrYlBmhepu2I6OxHOwvoib/RE2doafw2NzAqRExZ0Isan5bLn6bOaii0cFy9AL9bEbK6DJYK55XbvaMX6mDZgmC8WfPfOljZRUfCHz8S7ewKl0FXn44ii0K18znRNIFWK4ABeA54axUw0ZHg7luE56Cw0d2GJtMQPIKBR7ACCQ+H8e73GaEWQdtnjLQnYp1f2PULf6xZhnDBULoppcD86LLW9O7lkOZnQanoT+cJgum3fBkdzbPqWWgkiv42p6JHr2s2JHJVVEaQP5dVvvIUS2DiWFkxRU06rvjJO+E9AIAF/Haf83OsX7LtCiJK+sWjNr5/Fi/CzDpORmn2cU86EIqlZen1HS0gX3Vq8c+GlFlv0qf+OlS/deNchwmMtg1qT21XmLRBf5AgDZOCFsW1OJwLnKYXMWQwu02eUQ6QHLSHBqB+iiGSie6Kcn/xUofKREXhQeEFzrvmF7ftgHTEVtb3VYlhGN6C1rBTLIRMJ7iCmmX8NrvyU3u4P91aQAH4n8qp6CxC47a+ZahxMPg/SvYLPg36BKqdh7GXrGGECCdmrN4mJ6niF8ajwJKU0fPC3sjMejhNrLczV9YBb+yVG9cCLWRV0FYh20A+GOaYsj+0knsgYTurz8r83VyKpytcnERK+m5gWqyTWdYWdG60Py8o4Fa7dWtfJEhx8CbX0VOgTTwnRZc+dXUehFFwZF1FQHgyeFvj21llB1IcDt68VPiIeXHrTP2igQvhoVmnc+s4EJzBYlLwP3fRVJD+UaGsrDRH1W060cek/kSZvdfNGgXlud4kXuLHia9W7ZoqzXq7nBV74C0t8jT+MjZv0Ehw/DDs7CKMGqvoqoMAn2XnedGQUNtIq/A6k1m5DjhuT8saBEeWDWUfwjYQ8dxLUNKu50nD5ISo9XeAibpBkGJJf28Kekw1swN0XDAyngSM2JcEYxNA5fF8ZOBmjthn8xNYrWVeV6snKT+dyfFjYLyWxvDClbGAMEq/T+SBV0fxy088mYSyWQVtTeeO+rdyVHBWH/vLtAJ4hkGw/3JF+pfKYhunW/FtEwgFQ2Vj2BkwgsFZQqYgyrbn8815nIGF/vMfCm+PULQDa/J0K6cX9T/vRgQ6b0rvElCMDbSMuaFumqb5gaBUir3MTNWzXgD1PVFXteRQ2TSQ5KvBmpJI4Dwm09wRawePH14VtEFMnb2kc+8NvsDumSDDwx5oE
+        /Jc+F2+TuKf6aqm56QPB6FkdAqbMxarGFORIeIyzcDL5G9oNvY5FPknam+1ONaMIAAAAAAAAA==" alt="">
+        <div class="badge"></div>
+    </div>
+</body>
+</html>
